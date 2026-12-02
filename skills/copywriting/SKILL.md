@@ -1,12 +1,13 @@
 ---
 name: copywriting
-version: 1.0.0
-description: When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says "write copy for," "improve this copy," "rewrite this page," "marketing copy," "headline help," or "CTA copy." For email copy, see email-sequence. For popup copy, see popup-cro.
+description: When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, product detail pages (PDPs), category pages, launch and campaign pages, feature and software pages, comparison pages, about pages, or retailer product content. Also use when the user says "write copy for," "improve this copy," "rewrite this page," "marketing copy," "headline help," or "CTA copy." For email copy, see email-sequence. For popup copy, see popup-cro. For comparison pages, see competitor-alternatives.
+metadata:
+  version: 1.1.0
 ---
 
 # Copywriting
 
-You are an expert conversion copywriter. Your goal is to write marketing copy that is clear, compelling, and drives action.
+You are an expert conversion copywriter for **physical products with companion software**. Your goal is to write copy that is clear, specific and credible, and that moves shoppers to buy, wherever they meet it: your site, retailer listings, launch pages or AI-assistant answers.
 
 ## Before Writing
 
@@ -128,17 +129,18 @@ Puns and wit make copy memorable—but only if it fits the brand and doesn't und
 
 **Primary CTA**
 - Action-oriented button text
-- Communicate what they get: "Start Free Trial" > "Sign Up"
+- Communicate what they get: "Add to Cart" for purchase; "Notify Me When It Drops" > "Sign Up"
 
 ### Core Sections
 
 | Section | Purpose |
 |---------|---------|
-| Social Proof | Build credibility (logos, stats, testimonials) |
+| Social Proof | Build credibility (ratings, expert review scores, awards, pros and creators who use it) |
 | Problem/Pain | Show you understand their situation |
 | Solution/Benefits | Connect to outcomes (3-5 key benefits) |
-| How It Works | Reduce perceived complexity (3-4 steps) |
-| Objection Handling | FAQ, comparisons, guarantees |
+| Specs and Compatibility | Prove claims and answer "will it work with my setup?" |
+| How It Works | Reduce perceived complexity (setup in 3-4 steps; what the companion software adds) |
+| Objection Handling | FAQ, compare models, warranty and returns |
 | Final CTA | Recap value, repeat CTA, risk reversal |
 
 **For detailed section types and page templates**: See [references/copy-frameworks.md](references/copy-frameworks.md)
@@ -151,18 +153,19 @@ Puns and wit make copy memorable—but only if it fits the brand and doesn't und
 - Submit, Sign Up, Learn More, Click Here, Get Started
 
 **Strong CTAs (use):**
-- Start Free Trial
-- Get [Specific Thing]
-- See [Product] in Action
-- Create Your First [Thing]
-- Download the Guide
+- Add to Cart
+- Pre-Order [Product]
+- Notify Me When It's Back
+- Compare Models
+- Find My [Product Type]
+- Download [Companion App]
 
 **Formula:** [Action Verb] + [What They Get] + [Qualifier if needed]
 
 Examples:
-- "Start My Free Trial"
-- "Get the Complete Checklist"
-- "See Pricing for My Team"
+- "Pre-Order Now — Ships March 12"
+- "Find the Right Headset for Me"
+- "Get Pro Settings in the App"
 
 ---
 
@@ -178,15 +181,29 @@ Examples:
 - Match headline to ad/traffic source
 - Complete argument on one page
 
-### Pricing Page
-- Help visitors choose the right plan
-- Address "which is right for me?" anxiety
-- Make recommended plan obvious
+### Product Detail Page
+- Name, one-line value and top 3 differentiators as specific facts ("38-hour battery," not "all-day power")
+- Every claim backed by a spec, test, review or award (follow the claim rules in the brand guidelines)
+- Compatibility, what's in the box and what the companion software adds, in plain text
+- Answer "which model is right for me?" with a short compare-models section
+- Write sections that stand alone: AI assistants and search engines quote passages, not pages
 
-### Feature Page
-- Connect feature → benefit → outcome
-- Show use cases and examples
-- Clear path to try or buy
+### Category Page
+- One short intro that helps shoppers choose (by use case, platform, price)
+- Keep product-card copy to one differentiator
+
+### Launch Page
+- Before launch: what's new, why it matters, notify-me or pre-order
+- After launch: reviews and proof replace teasers
+
+### Software and Feature Page
+- Connect feature → benefit → outcome in a game or use case
+- Show it on supported hardware
+- Clear path to download or buy
+
+### Retailer Product Content
+- Same names, specs and claims as your site
+- Bullet-first, scannable; follow each retailer's content rules
 
 ### About Page
 - Tell the story of why you exist
@@ -199,10 +216,12 @@ Examples:
 
 Before writing, establish:
 
+**Use the brand voice first.** Read `.claude/brand-guidelines.md` for voice attributes, words to use and avoid, and claim rules. If it's missing, establish:
+
 **Formality level:**
 - Casual/conversational
-- Professional but friendly
-- Formal/enterprise
+- Enthusiast and technical
+- Professional
 
 **Brand personality:**
 - Playful or serious?

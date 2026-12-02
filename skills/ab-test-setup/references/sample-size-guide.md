@@ -113,7 +113,7 @@ Duration (days) = (Sample per variant × Number of variants) / (Daily traffic ×
 
 Even with sufficient sample size, run tests for at least:
 - **1 full week**: To capture day-of-week variation
-- **2 business cycles**: If B2B (weekday vs. weekend patterns)
+- **2 business cycles**: If traffic has strong weekday/weekend patterns; never span a launch or sale event
 - **Through paydays**: If e-commerce (beginning/end of month)
 
 ### Maximum Duration Guidelines

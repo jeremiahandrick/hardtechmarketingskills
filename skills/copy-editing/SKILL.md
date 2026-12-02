@@ -1,7 +1,8 @@
 ---
 name: copy-editing
-version: 1.0.0
-description: "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' or 'copy sweep.' This skill provides a systematic approach to editing marketing copy through multiple focused passes."
+description: "When the user wants to edit, review, or improve existing marketing copy, including product pages, retailer listings, launch copy and spec claims. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' 'claim check,' or 'copy sweep.' This skill provides a systematic approach to editing marketing copy through multiple focused passes, including a check that specs and claims are accurate and substantiated."
+metadata:
+  version: 1.1.0
 ---
 
 # Copy Editing
@@ -129,14 +130,23 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 - Statistics and data
 - Third-party validation
 - Guarantees and risk reversals
-- Customer logos
-- Review scores
+- Expert review scores and awards (with source and date)
+- Ratings and review counts by channel
+- Exact specs and test results
+- Pros, teams and creators who use the product (with approval)
 
 **Common proof gaps:**
 - "Trusted by thousands" (which thousands?)
 - "Industry-leading" (according to whom?)
 - "Customers love us" (show them saying it)
 - Results claims without specifics
+
+**Hardware claim checks:**
+- Specs match the official spec sheet exactly (battery hours, weight, latency, compatibility)
+- Comparative claims ("lightest," "fastest," "first," "#1") follow the brand's claim rules and have a current source
+- Compatibility statements are complete (which consoles, which OS versions, wired vs. wireless)
+- Regional versions match regional specs, prices and legal requirements
+- Partner, team and game names are approved for use
 
 **Process:**
 1. Identify every claim that needs proof
@@ -231,10 +241,10 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 - Hidden costs or surprises
 
 **Risk reducers to look for:**
-- Money-back guarantees
-- Free trials
-- "No credit card required"
-- "Cancel anytime"
+- Warranty length and coverage
+- Free returns and the returns window
+- Delivery date or shipping promise
+- Compatibility confirmation ("works with PS5, Xbox and PC")
 - Social proof near CTA
 - Clear expectations of what happens next
 - Privacy assurances
@@ -335,6 +345,7 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 - [ ] Social proof is specific and attributed
 - [ ] Numbers and stats have sources
 - [ ] No unearned superlatives
+- [ ] Specs match the official spec sheet; comparative claims are sourced and dated
 
 ### Specificity (Sweep 5)
 - [ ] Vague words replaced with concrete ones
@@ -352,7 +363,7 @@ Use these for faster reviews when a full seven-sweep process isn't needed.
 - [ ] Objections addressed near CTA
 - [ ] Trust signals present
 - [ ] Next steps are crystal clear
-- [ ] Risk reversals stated (guarantee, trial, etc.)
+- [ ] Risk reversals stated (warranty, returns, delivery promise)
 
 ### Final Checks
 - [ ] No typos or grammatical errors

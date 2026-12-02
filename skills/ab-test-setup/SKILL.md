@@ -1,7 +1,8 @@
 ---
 name: ab-test-setup
-version: 1.0.0
-description: When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test," "split test," "experiment," "test this change," "variant copy," "multivariate test," or "hypothesis." For tracking implementation, see analytics-tracking.
+description: When the user wants to plan, design, or implement an A/B test or experiment, including product page, cart and checkout, email and launch-page tests for DTC stores. Also use when the user mentions "A/B test," "split test," "experiment," "test this change," "variant copy," "multivariate test," or "hypothesis." For tracking implementation, see analytics-tracking. For Microsoft Clarity behavioral data, see clarity-ab-planner.
+metadata:
+  version: 1.1.0
 ---
 
 # A/B Test Setup
@@ -109,10 +110,16 @@ We'll know this is true when [metrics].
 - Things that shouldn't get worse
 - Stop test if significantly negative
 
-### Example: Pricing Page Test
-- **Primary**: Plan selection rate
-- **Secondary**: Time on page, plan distribution
-- **Guardrail**: Support tickets, refund rate
+### Example: Product Page Test (bundle module)
+- **Primary**: Revenue per visitor
+- **Secondary**: Add-to-cart rate, average order value, bundle take rate
+- **Guardrail**: Conversion rate, return rate, support contacts
+
+### Hardware and DTC Testing Notes
+- **Seasonality is extreme.** Launch weeks, sale events and holidays swing traffic and intent. Don't start or stop tests across these boundaries, and don't compare periods across them.
+- **Purchases are infrequent and high value.** Use revenue per visitor and add-to-cart as primary metrics when purchase volume is too low for significance.
+- **Stock changes break tests.** Pause or segment when a tested variant goes out of stock.
+- **Retail leakage.** A variant can push shoppers to buy at a retailer; watch where-to-buy click-outs as a secondary metric.
 
 ---
 

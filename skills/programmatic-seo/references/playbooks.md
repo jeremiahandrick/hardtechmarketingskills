@@ -95,7 +95,7 @@ Beyond mixing and matching data point permutations, these are the proven playboo
 ## 5. Examples
 
 **Pattern**: "[type] examples" or "[category] inspiration"
-**Example searches**: "saas landing page examples", "email subject line examples", "portfolio website examples"
+**Example searches**: "desk setup examples", "streaming setup examples", "keyboard build examples"
 
 **What it is**: Galleries or collections of real-world examples for inspiration.
 
@@ -158,25 +158,25 @@ Beyond mixing and matching data point permutations, these are the proven playboo
 
 ---
 
-## 8. Integrations
+## 8. Compatibility
 
-**Pattern**: "[your product] [other product] integration" or "[product] + [product]"
-**Example searches**: "slack asana integration", "zapier airtable", "hubspot salesforce sync"
+**Pattern**: "does [product] work with [platform]", "[product] [platform] setup"
+**Example searches**: "does [headset] work with PS5", "[keyboard] mac compatibility", "[controller] steam deck"
 
-**What it is**: Pages explaining how your product works with other tools.
+**What it is**: One page per product × platform combination, answering compatibility and setup.
 
 **Why it works**:
-- Captures users of other products
-- High intent (they want the solution)
-- Scales with integration ecosystem
+- High intent: the shopper is deciding or the owner is setting up
+- Reduces returns and support contacts
+- Support and compatibility pages are frequently cited by AI assistants
 
 **Value requirements**:
-- Real integration details
-- Setup instructions
-- Use cases for the combination
-- Working integration (not vaporware)
+- A direct yes/no/partial answer in the first sentence, with conditions (wired vs. wireless, features that don't work)
+- Platform-specific setup steps
+- Which companion-software features work on that platform
+- Data from the official compatibility matrix, kept in sync
 
-**URL structure**: `/integrations/[product]/` or `/connect/[product]/`
+**URL structure**: `/compatibility/[product]/[platform]/` or a section on the support center
 
 ---
 
@@ -268,6 +268,27 @@ Beyond mixing and matching data point permutations, these are the proven playboo
 
 ---
 
+## 13. Game and Pro Settings
+
+**Pattern**: "best [game] settings for [product type]", "[pro player] settings"
+**Example searches**: "best valorant mouse settings", "[pro] sensitivity and gear"
+
+**What it is**: Pages with recommended settings or presets per game, and pro or creator setups.
+
+**Why it works**:
+- Large, recurring demand tied to game releases and patches
+- Natural link to the companion software (apply the preset in one step)
+- Shareable in communities
+
+**Value requirements**:
+- Settings tested or sourced from named pros or creators (with permission)
+- Updated when games patch; show the last-updated date
+- Clear path to apply in the companion software
+
+**URL structure**: `/settings/[game]/` or `/settings/[game]/[product-type]/`
+
+---
+
 ## Choosing Your Playbook
 
 ### Match to Your Assets
@@ -275,7 +296,8 @@ Beyond mixing and matching data point permutations, these are the proven playboo
 | If you have... | Consider... |
 |----------------|-------------|
 | Proprietary data | Stats, Directories, Profiles |
-| Product with integrations | Integrations |
+| Product catalog with platform support | Compatibility |
+| Companion software with presets | Settings |
 | Design/creative product | Templates, Examples |
 | Multi-segment audience | Personas |
 | Local presence | Locations |
@@ -289,5 +311,5 @@ Beyond mixing and matching data point permutations, these are the proven playboo
 You can layer multiple playbooks:
 - **Locations + Personas**: "Marketing agencies for startups in Austin"
 - **Curation + Locations**: "Best coworking spaces in San Diego"
-- **Integrations + Personas**: "Slack for sales teams"
+- **Compatibility + Settings**: "[product] settings for [game] on PS5"
 - **Glossary + Translations**: Multi-language educational content

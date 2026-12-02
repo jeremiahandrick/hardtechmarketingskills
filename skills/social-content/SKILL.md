@@ -1,7 +1,8 @@
 ---
 name: social-content
-version: 1.0.0
-description: "When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms. Also use when the user mentions 'LinkedIn post,' 'Twitter thread,' 'social media,' 'content calendar,' 'social scheduling,' 'engagement,' or 'viral content.' This skill covers content creation, repurposing, and platform-specific strategies."
+description: "When the user wants help creating, scheduling, or optimizing social media and creator content for YouTube, TikTok, Instagram, Twitter/X, Reddit, Discord, Twitch, LinkedIn, Facebook or other platforms, including product launches and creator programs. Also use when the user mentions 'LinkedIn post,' 'Twitter thread,' 'social media,' 'content calendar,' 'social scheduling,' 'engagement,' or 'viral content.' This skill covers content creation, creator briefs, community participation, repurposing, and platform-specific strategies."
+metadata:
+  version: 1.1.0
 ---
 
 # Social Content
@@ -16,7 +17,7 @@ Before asking questions, read whichever context files exist: `.claude/brand-guid
 Gather this context (ask if not provided):
 
 ### 1. Goals
-- What's the primary objective? (Brand awareness, leads, traffic, community)
+- What's the primary objective? (Product awareness, launch buzz, DTC traffic, community, owner education)
 - What action do you want people to take?
 - Are you building personal brand, company brand, or both?
 
@@ -41,7 +42,10 @@ Gather this context (ask if not provided):
 
 | Platform | Best For | Frequency | Key Format |
 |----------|----------|-----------|------------|
-| LinkedIn | B2B, thought leadership | 3-5x/week | Carousels, stories |
+| YouTube | Reviews, setup guides, comparisons; heavily cited by AI assistants | 1-2x/week + Shorts | Long-form reviews, Shorts |
+| Reddit | Enthusiast communities, buying advice | Ongoing participation | Expert, disclosed answers; AMAs |
+| Discord / Twitch | Owner and gaming communities, live moments | Ongoing | Community events, streams |
+| LinkedIn | Corporate, recruiting, B2B and retail partners | 2-3x/week | Company news, behind the product |
 | Twitter/X | Tech, real-time, community | 3-10x/day | Threads, hot takes |
 | Instagram | Visual brands, lifestyle | 1-2 posts + Stories daily | Reels, carousels |
 | TikTok | Brand awareness, younger audiences | 1-4x/day | Short-form video |
@@ -55,15 +59,24 @@ Gather this context (ask if not provided):
 
 Build your content around 3-5 pillars that align with your expertise and audience interests.
 
-### Example for a SaaS Founder
+### Example for a Consumer Hardware Brand
 
 | Pillar | % of Content | Topics |
 |--------|--------------|--------|
-| Industry insights | 30% | Trends, data, predictions |
-| Behind-the-scenes | 25% | Building the company, lessons learned |
-| Educational | 25% | How-tos, frameworks, tips |
-| Personal | 15% | Stories, values, hot takes |
-| Promotional | 5% | Product updates, offers |
+| Product in action | 30% | Gameplay, sound and feel, setups, creator and pro clips |
+| Education | 25% | Settings, tips, features in the companion app, explainers |
+| Community | 20% | Owner setups, UGC reposts (with permission), events, memes |
+| Behind the product | 15% | Engineering and design stories, testing, pro feedback |
+| Promotional | 10% | Launches, drops, offers |
+
+## Creators and Communities
+
+Earned and creator content often outperforms brand posts, and it's what AI assistants and shoppers cite most:
+- **Creator briefs:** exact specs, what's new, key talking points, compatibility, disclosure requirements, embargo date. Give creators freedom in format and tone.
+- **Prioritize** review and setup channels that already rank or get cited for your category, plus pros and creators your audience follows.
+- **Communities (Reddit, Discord, forums):** participate as identified staff, answer questions with facts, never astroturf or post undisclosed promotion.
+- **UGC:** ask for rights before reposting; credit the owner.
+- Track creator content as part of launch readouts (see launch-strategy).
 
 ### Pillar Development Questions
 
@@ -184,7 +197,7 @@ Turn one piece of content into many:
 
 **Engagement:** Engagement rate, Comments (higher value than likes), Shares/reposts, Saves
 
-**Conversion:** Link clicks, Profile visits, DMs received, Leads attributed
+**Conversion:** Link clicks, DTC sessions and sales attributed, notify-me and pre-order sign-ups, creator code redemptions
 
 ### Weekly Review
 

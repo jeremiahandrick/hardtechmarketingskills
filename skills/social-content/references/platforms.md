@@ -4,7 +4,7 @@ Detailed strategies for each major social platform.
 
 ## LinkedIn
 
-**Best for:** B2B, thought leadership, professional networking, recruiting
+**Best for:** corporate news, recruiting, retail and B2B partners, leadership voices
 **Audience:** Professionals, decision-makers, job seekers
 **Posting frequency:** 3-5x per week
 **Best times:** Tuesday-Thursday, 7-8am, 12pm, 5-6pm

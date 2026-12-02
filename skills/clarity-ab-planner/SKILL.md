@@ -129,8 +129,8 @@ For sample size reference tables: See [ab-test-setup](../ab-test-setup/) skill.
 - **Full Specs** — one detailed table per test
 - **Recommended Test Order** — which to run first and why
 
-### .docx File
-Create a Word document titled: `A/B Test Plan — [Page Name] — [Date].docx`
+### Test Plan Document
+Write the plan as a document in the user's preferred format (for example, a Confluence-ready page, a shared doc, or a Word file if they ask for one), titled `A/B Test Plan — [Page Name] — [Date]`. Check `.claude/marketing-stack.md` for where plans live and whether publishing needs approval.
 
 Include:
 - Executive Summary (2–3 sentences)

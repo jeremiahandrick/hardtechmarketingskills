@@ -10,7 +10,7 @@ Headline formulas, page section types, and structural templates.
 > Understand how users are really experiencing your site without drowning in numbers
 
 **{Achieve desirable outcome} by {how product makes it possible}**
-> Generate more leads by seeing which companies visit your site
+> Hear every footstep before it rounds the corner
 
 **Turn {input} into {outcome}**
 > Turn your hard-earned sales into repeat customers
@@ -81,7 +81,7 @@ Headline formulas, page section types, and structural templates.
 > Get more revenue from your existing traffic
 
 **{Action verb} your {thing} like {admirable example}**
-> Market your SaaS like a Fortune 500
+> Pro-grade audio without the pro-grade price
 
 **What if you could {desirable outcome}?**
 > What if you could close deals 30% faster?
@@ -90,7 +90,7 @@ Headline formulas, page section types, and structural templates.
 > Everything you need to launch your course
 
 **The {adjective} {category} built for {audience}**
-> The lightweight CRM built for startups
+> The lightest wireless mouse built for esports
 
 ---
 
@@ -128,7 +128,7 @@ Headline formulas, page section types, and structural templates.
 **Final CTA Section**
 - Recap value proposition
 - Repeat primary CTA
-- Risk reversal (guarantee, free trial)
+- Risk reversal (warranty, free returns, satisfaction guarantee)
 
 ---
 
@@ -164,35 +164,35 @@ Headline formulas, page section types, and structural templates.
 
 **Comparison Section**
 - vs. competitors (name them or don't)
-- vs. status quo (spreadsheets, manual processes)
+- vs. your own models (compare-models table)
 - Tables or side-by-side format
 
-**Integrations / Partners**
-- Logos of tools you connect with
-- "Works with your stack" messaging
-- Builds credibility
+**Compatibility / Ecosystem**
+- Platform badges (PC, console, mobile)
+- "Works with your setup" messaging
+- Companion software and accessories that extend the product
 
-**Founder Story / Manifesto**
+**Brand Story / Heritage**
 - Why you built this
 - What you believe
 - Emotional connection
 - Differentiates from faceless competitors
 
-**Demo / Product Tour**
-- Interactive demos
-- Video walkthroughs
-- GIF previews
+**Product in Action**
+- Short demo videos (sound, feel, setup)
+- 360° or detail imagery
+- Creator and pro clips
 - Shows product in action
 
-**Pricing Preview**
-- Teaser even on non-pricing pages
-- Starting price or "from $X/mo"
-- Moves decision-makers forward
+**Price and Value**
+- Price near the CTA; savings shown clearly during promotions
+- "From $X" for product lines with several models
+- What's included (in the box, software, warranty)
 
 **Guarantee / Risk Reversal**
 - Money-back guarantee
-- Free trial terms
-- "Cancel anytime"
+- Warranty and returns terms
+- Free returns window
 - Reduces friction
 
 **Stats Section**
@@ -255,22 +255,21 @@ Good for ad landing pages where brevity matters.
 
 ---
 
-### Enterprise/B2B Landing Page
+### Product Detail Page
 
 ```
-1. Hero (outcome-focused headline)
-2. Logo bar (recognizable companies)
-3. Problem section (business pain)
-4. Solution overview
-5. Use cases by role/department
-6. Security/compliance section
-7. Integration logos
-8. Case study with metrics
-9. ROI/value section
-10. Contact/demo CTA
+1. Hero: name, one-line value, price, rating, variant picker, add to cart, delivery and returns
+2. Top 3 differentiators with proof
+3. Compare models
+4. Compatibility and what's in the box
+5. Companion software
+6. Reviews and expert scores
+7. Full specs table
+8. FAQs (plain text)
+9. Final CTA with warranty and returns
 ```
 
-Addresses enterprise buyer concerns.
+Each section should stand alone so search engines and AI assistants can quote it.
 
 ---
 
@@ -282,11 +281,11 @@ Addresses enterprise buyer concerns.
 3. Feature highlights (3-5)
 4. Before/after comparison
 5. Early testimonials
-6. Launch pricing or early access offer
+6. Availability: pre-order or notify-me, ship date, where to buy
 7. CTA with urgency
 ```
 
-Good for ProductHunt, launches, or announcements.
+Good for new products, models and major software features. See launch-strategy.
 
 ---
 
