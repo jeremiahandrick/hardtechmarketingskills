@@ -112,6 +112,8 @@ Use with the `launch-strategy` skill. Adapt the checklist to the launch tier: Ti
 - [ ] Bundles and accessory attach offers configured
 - [ ] Checkout and stock tested end to end
 - [ ] Launch tracking verified (see analytics-tracking)
+- [ ] Pre-launch crawl of new pages passes: indexable, canonical, hreflang, structured data, rendered content (see seo-audit)
+- [ ] Post-launch crawl booked for L+7
 
 ### Software and firmware (L-120 to L-0)
 - [ ] Day-one firmware locked and tested

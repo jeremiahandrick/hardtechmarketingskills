@@ -1,8 +1,8 @@
 ---
 name: seo-audit
-description: When the user wants to audit, review, or diagnose SEO issues on their site, especially ecommerce sites with product variants, regional storefronts and support centers. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO," "meta tags review," or "SEO health check." For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema-markup. For AI-assistant visibility (AEO/GEO), use your AEO skill if one is installed.
+description: When the user wants to audit, review, or diagnose SEO issues on their site, especially ecommerce sites with product variants, regional storefronts and support centers. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO," "meta tags review," or "SEO health check." For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema-markup. Uses site-crawler data (e.g. the Sitebulb MCP) when available. For AI-assistant visibility (AEO/GEO), use your AEO skill if one is installed.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # SEO Audit
@@ -31,6 +31,17 @@ Before auditing, understand:
    - Full site audit or specific pages?
    - Technical + on-page, or one focus area?
    - Access to Search Console / analytics?
+
+### Use crawler data when available
+
+Check `.claude/marketing-stack.md` and the available tools for a site crawler (Sitebulb, Screaming Frog, Lumar or similar). If one is connected or the user has an export:
+
+1. Read [crawler-data.md](references/crawler-data.md): check crawl date, scope and comparability before quoting any number.
+2. Pull the latest finished crawl. For the Sitebulb MCP, follow [sitebulb-mcp.md](references/sitebulb-mcp.md).
+3. Join crawl issues with Search Console, analytics and AEO-tool data, and prioritize by business value, not issue count.
+4. Use the sections below to interpret and add to the crawl findings. Sample pages manually only for what the crawl doesn't cover (content quality, E-E-A-T, intent match).
+
+If no crawler is available, audit by sampling key templates (home, category, product, support, blog) and say that findings are sampled.
 
 ---
 
@@ -339,7 +350,7 @@ Before auditing, understand:
 For each issue:
 - **Issue**: What's wrong
 - **Impact**: SEO impact (High/Medium/Low)
-- **Evidence**: How you found it
+- **Evidence**: How you found it (crawl and date, Search Console, or manual sample) and how many URLs or templates are affected
 - **Fix**: Specific recommendation
 - **Priority**: 1-5 or High/Medium/Low
 
@@ -361,6 +372,8 @@ Same format as above
 
 - [AI Writing Detection](references/ai-writing-detection.md): Common AI writing patterns to avoid (em dashes, overused phrases, filler words)
 - [AEO & GEO Patterns](references/aeo-geo-patterns.md): Content patterns optimized for answer engines and AI citation
+- [Working From Crawler Data](references/crawler-data.md): Data checks, business-value prioritization, hardware/DTC issue mapping, regression tracking
+- [Sitebulb MCP Workflow](references/sitebulb-mcp.md): Call order, reports and handoffs to Sitebulb's own skills
 
 ---
 
@@ -375,9 +388,9 @@ Same format as above
 - Schema Validator
 
 **Paid Tools** (if available)
+- Sitebulb (MCP connector available; see tools/integrations/sitebulb.md)
 - Screaming Frog
 - Ahrefs / Semrush
-- Sitebulb
 - ContentKing
 
 ---

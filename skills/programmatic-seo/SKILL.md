@@ -2,7 +2,7 @@
 name: programmatic-seo
 description: When the user wants to create SEO-driven pages at scale using templates and data, including compatibility pages ("does [product] work with [platform]"), game and pro settings pages, spec and model pages, and comparison pages for a product catalog. Also use when the user mentions "programmatic SEO," "template pages," "pages at scale," "compatibility pages," "settings pages," "directory pages," "location pages," "comparison pages," or "building many pages for SEO." For auditing existing SEO issues, see seo-audit.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Programmatic SEO
@@ -167,6 +167,8 @@ You can layer multiple playbooks (e.g., "Best coworking spaces in San Diego").
 
 ### Pre-Launch Checklist
 
+**Before scaling, check the current site.** If crawl data is available (see seo-audit, `references/crawler-data.md`), look at existing orphan pages, duplicate content and non-indexable URLs. Adding thousands of pages to a site that already has those problems multiplies them.
+
 **Content quality:**
 - [ ] Each page provides unique value
 - [ ] Answers search intent
@@ -191,6 +193,8 @@ You can layer multiple playbooks (e.g., "Best coworking spaces in San Diego").
 ### Post-Launch Monitoring
 
 Track: Indexation rate, Rankings, Traffic, Engagement, Conversion
+
+Crawl the new page set after launch and again a month later: confirm pages are linked (not orphaned), indexable, in the sitemap and not flagged as near-duplicates.
 
 Watch for: Thin content warnings, Ranking drops, Manual actions, Crawl errors
 

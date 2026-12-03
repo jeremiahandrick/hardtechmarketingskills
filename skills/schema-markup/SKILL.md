@@ -2,7 +2,7 @@
 name: schema-markup
 description: "When the user wants to add, fix, or optimize schema markup and structured data, especially for ecommerce product pages with variants, offers, reviews, shipping and returns, and for companion apps. Also use when the user mentions 'schema markup,' 'structured data,' 'JSON-LD,' 'rich results,' 'schema.org,' 'product schema,' 'ProductGroup,' 'variants,' 'review schema,' 'merchant listings' or 'breadcrumb schema.' Structured data also helps AI assistants read product facts. For broader SEO issues, see seo-audit."
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Schema Markup
@@ -139,6 +139,15 @@ You can combine multiple schema types on one page using `@graph`:
 - **Google Rich Results Test**: https://search.google.com/test/rich-results
 - **Schema.org Validator**: https://validator.schema.org/
 - **Search Console**: Enhancements reports
+- **Site crawler** (e.g. Sitebulb's structured-data report): coverage and errors across every template, not one URL at a time
+
+### Validate at site scale
+
+Testing one URL proves the code works; it doesn't prove every product page got it. When crawl data is available (see seo-audit, `references/crawler-data.md`):
+
+1. **Before writing schema**, check what already exists by template: which types are present, which are invalid, which pages have none. Don't assume a gap.
+2. **After deploying**, confirm in the next crawl that coverage reached every product, category and support template, and that price and availability match the page.
+3. Check the crawler's response-vs-render comparison. Schema injected by JavaScript may be missed by some crawlers, including AI crawlers.
 
 ### Common Errors
 
