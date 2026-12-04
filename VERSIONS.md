@@ -16,7 +16,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | email-sequence | 2.0.0 | 2026-12-02 |
 | form-cro | 1.0.0 | 2026-01-27 |
 | free-tool-strategy | 1.0.0 | 2026-01-27 |
-| launch-strategy | 2.0.0 | 2026-12-02 |
+| launch-strategy | 2.1.0 | 2026-12-02 |
 | marketing-ideas | 1.0.0 | 2026-01-27 |
 | marketing-psychology | 1.0.0 | 2026-01-27 |
 | marketing-stack-context | 1.0.0 | 2026-12-02 |
@@ -27,13 +27,20 @@ Current versions of all skills. Agents can compare against local versions to che
 | popup-cro | 1.0.0 | 2026-01-27 |
 | pricing-strategy | 1.0.0 | 2026-01-27 |
 | product-marketing-context | 2.0.0 | 2026-12-02 |
-| programmatic-seo | 1.1.0 | 2026-12-02 |
+| programmatic-seo | 1.2.0 | 2026-12-02 |
 | referral-program | 1.0.0 | 2026-01-27 |
-| schema-markup | 1.1.0 | 2026-12-02 |
-| seo-audit | 1.1.0 | 2026-12-02 |
+| schema-markup | 1.2.0 | 2026-12-02 |
+| seo-audit | 1.2.0 | 2026-12-02 |
 | social-content | 1.1.0 | 2026-12-02 |
 
 ## Recent Changes
+
+### 2026-12-02 (Crawler data: Sitebulb MCP)
+- seo-audit 1.2: uses site-crawler data when available; new references for crawl data checks, business-value prioritization and the Sitebulb MCP workflow, with handoffs to Sitebulb's own skills
+- schema-markup 1.2: validate structured data at site scale with crawl data
+- programmatic-seo 1.2: crawl checks before scaling and after launch
+- launch-strategy 2.1: pre-launch crawl of new pages and an L+7 post-launch crawl
+- tools: added Sitebulb to the registry and integrations
 
 ### 2026-12-02 (Tier 3: content, SEO and testing)
 - content-strategy 1.1: explainers, support and compatibility content, settings libraries; reviews and retailer Q&A as research sources

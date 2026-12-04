@@ -2,7 +2,7 @@
 name: launch-strategy
 description: "When the user wants to plan or run a hardware product launch (new product introduction, NPI), a new model or colorway, a software feature release for a hardware ecosystem, or a launch readout. Also use when the user mentions 'launch,' 'NPI,' 'go-to-market,' 'GTM,' 'sell-in,' 'embargo,' 'review program,' 'launch plan,' 'launch checklist,' 'pre-order,' or 'launch readout.' Covers launch tiers, the L-180 to L+90 timeline, retail readiness, review and creator seeding, DTC launch, companion software, AI-answer visibility and launch measurement. For launch emails see email-sequence; for product pages see page-cro."
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 ---
 
 # Launch Strategy (Hardware NPI)
@@ -71,6 +71,7 @@ Plan backward from the launch date (L). Each phase has exit criteria; don't move
 - Review and creator samples shipped under embargo; review guide and briefing sessions
 - Retailer listings and content staged for the date
 - Product page built and tested; structured data and product feed prepared
+- Pre-launch crawl of the new pages (staging or hidden URLs): indexable, canonical, hreflang, structured data, rendered content (see seo-audit)
 - DTC pre-order or notify-me, if used; launch email audiences built
 - Paid media and retail media plans locked
 - AI-visibility plan prepared: the launch prompt set (discovery, comparison, transactional, post-purchase questions) is drafted but **not** loaded into third-party tools until announcement
@@ -91,6 +92,7 @@ Plan backward from the launch date (L). Each phase has exit criteria; don't move
 - Comparison and buying-guide content (see competitor-alternatives)
 - Accessory, bundle and software attach offers
 - First retail promotion window and price discipline
+- Post-launch crawl at L+7: product, support and accessory pages are linked, indexed and error-free
 - Readouts at **L+7, L+30 and L+90**
 
 ---

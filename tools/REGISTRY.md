@@ -23,6 +23,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | google-search-console | SEO | ✓ | - | - | ✓ | [google-search-console.md](integrations/google-search-console.md) |
 | semrush | SEO | ✓ | - | - | - | [semrush.md](integrations/semrush.md) |
 | ahrefs | SEO | ✓ | - | - | - | [ahrefs.md](integrations/ahrefs.md) |
+| sitebulb | SEO | - | ✓ | - | - | [sitebulb.md](integrations/sitebulb.md) |
 | hubspot | CRM | ✓ | - | ✓ | ✓ | [hubspot.md](integrations/hubspot.md) |
 | salesforce | CRM | ✓ | - | ✓ | ✓ | [salesforce.md](integrations/salesforce.md) |
 | stripe | Payments | ✓ | ✓ | ✓ | ✓ | [stripe.md](integrations/stripe.md) |
@@ -72,8 +73,9 @@ Search engine optimization tools for keyword research, rank tracking, and site a
 | **google-search-console** | Free, authoritative search data | Direct from Google |
 | **semrush** | Competitive analysis, keyword research | Comprehensive |
 | **ahrefs** | Backlink analysis, content research | Best for links |
+| **sitebulb** | Technical site audits (crawler) | Read-only MCP plus companion skills |
 
-**Agent recommendation**: Google Search Console is essential (free). Add Semrush or Ahrefs for competitive research.
+**Agent recommendation**: Google Search Console is essential (free). Add Semrush or Ahrefs for competitive research. Add a crawler such as Sitebulb for technical audits at site scale.
 
 ### CRM
 
