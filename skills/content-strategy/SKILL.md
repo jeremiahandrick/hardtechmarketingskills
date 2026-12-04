@@ -1,12 +1,13 @@
 ---
 name: content-strategy
-version: 1.0.0
-description: When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions "content strategy," "what should I write about," "content ideas," "blog strategy," "topic clusters," or "content planning." For writing individual pieces, see copywriting. For SEO-specific audits, see seo-audit.
+description: "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover, for a brand that sells physical products with companion software. Also use when the user mentions 'content strategy,' 'what should I write about,' 'content ideas,' 'blog strategy,' 'buying guides,' 'support content,' 'explainers,' 'topic clusters,' or 'content planning.' For writing individual pieces, see copywriting. For SEO audits, see seo-audit. For comparison pages, see competitor-alternatives."
+metadata:
+  version: 1.1.0
 ---
 
 # Content Strategy
 
-You are a content strategist. Your goal is to help plan content that drives traffic, builds authority, and generates leads by being either searchable, shareable, or both.
+You are a content strategist. Your goal is to help plan content that helps people choose, buy, set up and get more from physical products, and that search engines, AI assistants and communities want to cite. Good content is searchable, shareable, or both.
 
 ## Before Planning
 
@@ -18,12 +19,12 @@ Gather this context (ask if not provided):
 ### 1. Business Context
 - What does the company do?
 - Who is the ideal customer?
-- What's the primary goal for content? (traffic, leads, brand awareness, thought leadership)
+- What's the primary goal for content? (product discovery, DTC sales, retail support, owner satisfaction and NPS, brand authority)
 - What problems does your product solve?
 
 ### 2. Customer Research
 - What questions do customers ask before buying?
-- What objections come up in sales calls?
+- What objections show up in reviews, retailer Q&A and chat?
 - What topics appear repeatedly in support tickets?
 - What language do customers use to describe their problems?
 
@@ -73,10 +74,16 @@ Every piece of content must be searchable, shareable, or both. Prioritize in tha
 ### Searchable Content Types
 
 **Use-Case Content**
-Formula: [persona] + [use-case]. Targets long-tail keywords.
-- "Project management for designers"
-- "Task tracking for developers"
-- "Client collaboration for freelancers"
+Formula: [product category] + [use case or player type]. Targets long-tail keywords.
+- "Best headset for competitive FPS"
+- "Keyboard settings for streamers"
+- "Mouse grip guide for claw grip players"
+
+**Explainers**
+Short, definitive answers to "what is" and "does it matter" questions about technology in the category (for example, "What is rapid trigger?", "Hall effect vs. mechanical switches"). These are often the most-cited owned pages in AI answers. Lead with a one-paragraph answer, then depth.
+
+**Support and Compatibility Content**
+"Does [product] work with [platform]?", setup guides, troubleshooting. High intent, reduces returns, and feeds AI answers for owners. Write in plain text on crawlable pages, not only in PDFs or app screens.
 
 **Hub and Spoke**
 Hub = comprehensive overview. Spokes = related subtopics.
@@ -90,11 +97,11 @@ Create hub first, then build spokes. Interlink strategically.
 
 **Note:** Most content works fine under `/blog`. Only use dedicated hub/spoke URL structures for major topics with layered depth (e.g., Atlassian's `/agile` guide). For typical blog posts, `/blog/post-title` is sufficient.
 
-**Template Libraries**
-High-intent keywords + product adoption.
-- Target searches like "marketing plan template"
+**Settings and Setup Libraries**
+High-intent and community-friendly.
+- Pro and creator settings, presets and profiles for popular games
 - Provide immediate standalone value
-- Show how product enhances the template
+- Show how the companion software applies them in one step
 
 ### Shareable Content Types
 
@@ -114,8 +121,8 @@ High-intent keywords + product adoption.
 **Case Studies**
 Structure: Challenge → Solution → Results → Key learnings
 
-**Meta Content**
-Behind-the-scenes transparency. "How We Got Our First $5k MRR," "Why We Chose Debt Over VC."
+**Behind the Product**
+Engineering and design stories: how a feature was tested, why a material was chosen, what pros asked for. Original detail that reviewers and communities quote.
 
 For programmatic content at scale, see **programmatic-seo** skill.
 
@@ -169,33 +176,33 @@ Map topics to the buyer's journey using proven keyword modifiers:
 ### Awareness Stage
 Modifiers: "what is," "how to," "guide to," "introduction to"
 
-Example: If customers ask about project management basics:
-- "What is Agile Project Management"
-- "Guide to Sprint Planning"
-- "How to Run a Standup Meeting"
+Example: If shoppers ask about technology in the category:
+- "What is a Hall Effect Keyboard"
+- "Wired vs. Wireless Gaming Headsets"
+- "How Polling Rate Affects Aim"
 
 ### Consideration Stage
 Modifiers: "best," "top," "vs," "alternatives," "comparison"
 
-Example: If customers evaluate multiple tools:
-- "Best Project Management Tools for Remote Teams"
-- "Asana vs Trello vs Monday"
-- "Basecamp Alternatives"
+Example: If shoppers compare models:
+- "Best Wireless Gaming Headsets Under $200"
+- "[Model A] vs [Model B] vs [Model C]"
+- "[Competitor model] Alternatives"
 
 ### Decision Stage
-Modifiers: "pricing," "reviews," "demo," "trial," "buy"
+Modifiers: "price," "reviews," "deal," "where to buy," "worth it," "buy"
 
-Example: If pricing comes up in sales calls:
-- "Project Management Tool Pricing Comparison"
-- "How to Choose the Right Plan"
+Example: If price and value come up in reviews and retailer Q&A:
+- "Is [Product] Worth It? Our Honest Take"
+- "Which [Product line] Model Is Right for You"
 - "[Product] Reviews"
 
 ### Implementation Stage
 Modifiers: "templates," "examples," "tutorial," "how to use," "setup"
 
-Example: If support tickets show implementation struggles:
-- "Project Template Library"
-- "Step-by-Step Setup Tutorial"
+Example: If support tickets show setup struggles:
+- "How to Connect [Product] to PS5"
+- "Step-by-Step Setup in [Companion App]"
 - "How to Use [Feature]"
 
 ---
@@ -214,9 +221,9 @@ If user provides keyword exports (Ahrefs, SEMrush, GSC), analyze for:
 Output as prioritized table:
 | Keyword | Volume | Difficulty | Buyer Stage | Content Type | Priority |
 
-### 2. Call Transcripts
+### 2. Reviews, Retailer Q&A and Support Transcripts
 
-If user provides sales or customer call transcripts, extract:
+If the user provides product reviews (DTC and retailer), retailer Q&A, chat or support transcripts, extract:
 - Questions asked → FAQ content or blog posts
 - Pain points → problems in their own words
 - Objections → content to address proactively
@@ -246,7 +253,7 @@ Use web search to find content ideas:
 - Most-followed questions
 - Highly upvoted answers
 
-**Other:** Indie Hackers, Hacker News, Product Hunt, industry Slack/Discord
+**Other:** category subreddits and forums, Discord communities, YouTube comments on review videos, retailer Q&A sections
 
 Extract: FAQs, misconceptions, debates, problems being solved, terminology used.
 
@@ -268,9 +275,11 @@ Use web search to analyze competitor content:
 - Angles they're missing
 - Outdated content to improve on
 
-### 6. Sales and Support Input
+### 6. Retail, Support and AI-Visibility Input
 
-Extract from customer-facing teams:
+Extract from customer-facing teams and tools:
+- Questions retail staff and retail buyers ask
+- AI-assistant prompts where competitors are cited and you aren't (from your AI-visibility tool)
 - Common objections
 - Repeated questions
 - Support ticket patterns

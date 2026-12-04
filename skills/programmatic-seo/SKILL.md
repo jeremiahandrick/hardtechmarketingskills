@@ -1,7 +1,8 @@
 ---
 name: programmatic-seo
-version: 1.0.0
-description: When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions "programmatic SEO," "template pages," "pages at scale," "directory pages," "location pages," "[keyword] + [city] pages," "comparison pages," "integration pages," or "building many pages for SEO." For auditing existing SEO issues, see seo-audit.
+description: When the user wants to create SEO-driven pages at scale using templates and data, including compatibility pages ("does [product] work with [platform]"), game and pro settings pages, spec and model pages, and comparison pages for a product catalog. Also use when the user mentions "programmatic SEO," "template pages," "pages at scale," "compatibility pages," "settings pages," "directory pages," "location pages," "comparison pages," or "building many pages for SEO." For auditing existing SEO issues, see seo-audit.
+metadata:
+  version: 1.1.0
 ---
 
 # Programmatic SEO
@@ -66,7 +67,7 @@ Better to have 100 great pages than 10,000 thin ones.
 
 ---
 
-## The 12 Playbooks (Overview)
+## The 13 Playbooks (Overview)
 
 | Playbook | Pattern | Example |
 |----------|---------|---------|
@@ -77,7 +78,8 @@ Better to have 100 great pages than 10,000 thin ones.
 | Examples | "[type] examples" | "landing page examples" |
 | Locations | "[service] in [location]" | "dentists in austin" |
 | Personas | "[product] for [audience]" | "crm for real estate" |
-| Integrations | "[product A] [product B] integration" | "slack asana integration" |
+| Compatibility | "does [product] work with [platform]" | "does [headset] work with PS5" |
+| Settings | "best [game] settings for [product type]" | "best valorant mouse settings" |
 | Glossary | "what is [term]" | "what is pSEO" |
 | Translations | Content in multiple languages | Localized content |
 | Directory | "[category] tools" | "ai copywriting tools" |
@@ -92,7 +94,8 @@ Better to have 100 great pages than 10,000 thin ones.
 | If you have... | Consider... |
 |----------------|-------------|
 | Proprietary data | Directories, Profiles |
-| Product with integrations | Integrations |
+| Product catalog with platform support | Compatibility |
+| Companion software with presets or settings | Settings |
 | Design/creative product | Templates, Examples |
 | Multi-segment audience | Personas |
 | Local presence | Locations |

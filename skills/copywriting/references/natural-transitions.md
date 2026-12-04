@@ -228,7 +228,7 @@ For claims that need qualification or aren't absolute:
 
 ## Best Practice Guidelines
 
-1. **Match tone to audience**: B2B content can be slightly more formal; B2C often benefits from conversational transitions
+1. **Match tone to audience**: enthusiast and technical audiences reward precision; general consumer content benefits from conversational transitions
 2. **Vary your transitions**: Repeating the same phrase gets noticed (and not in a good way)
 3. **Don't over-signpost**: Trust your reader; every sentence doesn't need a transition
 4. **Use for scannability**: Transitions at paragraph starts help skimmers navigate

@@ -1,7 +1,8 @@
 ---
 name: seo-audit
-version: 1.0.0
-description: When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO," "meta tags review," or "SEO health check." For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema-markup.
+description: When the user wants to audit, review, or diagnose SEO issues on their site, especially ecommerce sites with product variants, regional storefronts and support centers. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO," "meta tags review," or "SEO health check." For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema-markup. For AI-assistant visibility (AEO/GEO), use your AEO skill if one is installed.
+metadata:
+  version: 1.1.0
 ---
 
 # SEO Audit
@@ -16,7 +17,8 @@ Before asking questions, read whichever context files exist: `.claude/brand-guid
 Before auditing, understand:
 
 1. **Site Context**
-   - What type of site? (SaaS, e-commerce, blog, etc.)
+   - What type of site? (DTC ecommerce, brand site with retailer click-outs, support center, blog)
+   - Regional storefronts and languages? Separate support or help-center domain?
    - What's the primary business goal for SEO?
    - What keywords/topics are priorities?
 
@@ -290,19 +292,23 @@ Before auditing, understand:
 
 ## Common Issues by Site Type
 
-### SaaS/Product Sites
-- Product pages lack content depth
-- Blog not integrated with product pages
-- Missing comparison/alternative pages
-- Feature pages thin on content
-- No glossary/educational content
+### Hardware / DTC Ecommerce
+- Thin category pages with no buying guidance
+- Product variants (color, platform) creating duplicate URLs or missing canonicals
+- Duplicate product descriptions across regions, retailers and variants
+- Missing or inconsistent product structured data (ProductGroup, Offer, reviews)
+- Faceted navigation creating crawl traps and duplicates
+- Out-of-stock and discontinued products mishandled (404 instead of redirect to successor or kept with alternatives)
+- Specs, FAQs and compatibility rendered only by JavaScript or inside images
+- Support/help center on a separate domain that isn't linked from product pages
+- hreflang errors across regional storefronts
+- Crawl budget lost to internal API endpoints, search pages or parameters (check server or CDN logs)
+- Missing comparison, buying-guide and explainer content
 
-### E-commerce
-- Thin category pages
-- Duplicate product descriptions
-- Missing product schema
-- Faceted navigation creating duplicates
-- Out-of-stock pages mishandled
+### Companion Software Pages
+- Download and feature pages thin on content
+- Release notes and supported-device lists not indexable
+- No glossary or explainer content for features
 
 ### Content/Blog Sites
 - Outdated content not refreshed

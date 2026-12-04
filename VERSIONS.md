@@ -4,20 +4,22 @@ Current versions of all skills. Agents can compare against local versions to che
 
 | Skill | Version | Last Updated |
 |-------|---------|--------------|
-| ab-test-setup | 1.0.0 | 2026-01-27 |
-| brand-guidelines-context | 2.0.0 | 2026-12-02 |
+| ab-test-setup | 1.1.0 | 2026-12-02 |
 | analytics-tracking | 2.0.0 | 2026-12-02 |
+| brand-guidelines-context | 2.0.0 | 2026-12-02 |
+| checkout-cro | 1.0.0 | 2026-12-02 |
+| clarity-ab-planner | 1.0.1 | 2026-12-02 |
 | competitor-alternatives | 2.0.0 | 2026-12-02 |
-| content-strategy | 1.0.0 | 2026-01-27 |
-| copy-editing | 1.0.0 | 2026-01-27 |
-| copywriting | 1.0.0 | 2026-01-27 |
+| content-strategy | 1.1.0 | 2026-12-02 |
+| copy-editing | 1.1.0 | 2026-12-02 |
+| copywriting | 1.1.0 | 2026-12-02 |
 | email-sequence | 2.0.0 | 2026-12-02 |
 | form-cro | 1.0.0 | 2026-01-27 |
 | free-tool-strategy | 1.0.0 | 2026-01-27 |
 | launch-strategy | 2.0.0 | 2026-12-02 |
-| marketing-stack-context | 1.0.0 | 2026-12-02 |
 | marketing-ideas | 1.0.0 | 2026-01-27 |
 | marketing-psychology | 1.0.0 | 2026-01-27 |
+| marketing-stack-context | 1.0.0 | 2026-12-02 |
 | onboarding-cro | 2.0.0 | 2026-12-02 |
 | page-cro | 2.0.0 | 2026-12-02 |
 | paid-ads | 1.0.0 | 2026-01-27 |
@@ -25,13 +27,23 @@ Current versions of all skills. Agents can compare against local versions to che
 | popup-cro | 1.0.0 | 2026-01-27 |
 | pricing-strategy | 1.0.0 | 2026-01-27 |
 | product-marketing-context | 2.0.0 | 2026-12-02 |
-| programmatic-seo | 1.0.0 | 2026-01-27 |
+| programmatic-seo | 1.1.0 | 2026-12-02 |
 | referral-program | 1.0.0 | 2026-01-27 |
 | schema-markup | 1.1.0 | 2026-12-02 |
-| seo-audit | 1.0.0 | 2026-01-27 |
-| social-content | 1.0.0 | 2026-01-27 |
+| seo-audit | 1.1.0 | 2026-12-02 |
+| social-content | 1.1.0 | 2026-12-02 |
 
 ## Recent Changes
+
+### 2026-12-02 (Tier 3: content, SEO and testing)
+- content-strategy 1.1: explainers, support and compatibility content, settings libraries; reviews and retailer Q&A as research sources
+- copywriting 1.1: PDP, category, launch, software and retailer copy; hardware CTAs and proof
+- copy-editing 1.1: hardware claim and spec checks in the Prove It sweep
+- social-content 1.1: YouTube, Reddit, Discord; creators and communities; consumer hardware pillars
+- seo-audit 1.1: hardware/DTC ecommerce issues (variants, regions, support domain, crawl budget)
+- programmatic-seo 1.1: compatibility and game-settings playbooks replace integrations
+- ab-test-setup 1.1: DTC testing notes (seasonality, stock, retail leakage); hardware examples
+- clarity-ab-planner 1.0.1: test plan delivered in the user's preferred document format
 
 ### 2026-12-02 (Tier 2: FY27 pillar skills)
 - launch-strategy 2.0: hardware NPI playbook (tiers, L-180 to L+90, retail, reviews, AI answers, readouts) with checklist and brief template
